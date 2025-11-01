@@ -1,0 +1,5 @@
+C:\Users\sara fuss\Desktop\Michal\שנה ב\פרקטיקוד\praktikod1\praktikod1\obj\Debug\net8.0\praktikod1.csproj.AssemblyReference.cache
+C:\Users\sara fuss\Desktop\Michal\שנה ב\פרקטיקוד\praktikod1\praktikod1\obj\Debug\net8.0\praktikod1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sara fuss\Desktop\Michal\שנה ב\פרקטיקוד\praktikod1\praktikod1\obj\Debug\net8.0\praktikod1.AssemblyInfoInputs.cache
+C:\Users\sara fuss\Desktop\Michal\שנה ב\פרקטיקוד\praktikod1\praktikod1\obj\Debug\net8.0\praktikod1.AssemblyInfo.cs
+C:\Users\sara fuss\Desktop\Michal\שנה ב\פרקטיקוד\praktikod1\praktikod1\obj\Debug\net8.0\praktikod1.csproj.CoreCompileInputs.cache
